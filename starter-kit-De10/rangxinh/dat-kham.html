@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Đặt lịch khám – Răng Xinh Dental</title>
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, liên kết css/style.css -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Răng Xinh Dental</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html#bac-si">Bác sĩ</a></li>
+          <li><a href="index.html#bang-gia">Bảng giá</a></li>
+          <li><a href="dat-kham.html">Đặt khám</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-cta" href="dat-kham.html">Đặt lịch khám</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Đặt lịch khám</h1>
+    <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action cho form -->
+    <form class="booking-form" method="post" action="xac-nhan.html">
+      <p>
+        <label for="ho-ten">Họ tên</label>
+        <input type="text" id="ho-ten" name="ho_ten" required maxlength="50">
+      </p>
+      <p>
+        <label for="dien-thoai">Số điện thoại</label>
+        <input type="tel" name="dien_thoai" id="dien-thoai" required pattern="0[0-9] {9}">
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô dien_thoai -->
+      </p>
+      <p>
+        <label for="ngay-kham">Ngày khám</label>
+        <input type="date" id="ngay-kham" name="ngay_kham" required>
+      </p>
+      <p>
+        <label for="dich-vu">Dịch vụ</label>
+        <select id="dich-vu" name="dich_vu" required>
+          <option value="">-- Chọn --</option>
+          <option value="cao-voi">Cạo vôi răng</option>
+          <option value="tram">Trám răng</option>
+          <option value="tay-trang">Tẩy trắng</option>
+          <!-- HOAN_THIEN (Mục 4.3): điền for, thêm required cho select và 3 option -->
+        </select>
+      </p>
+      <p>
+        <label for="">Tuổi</label>
+        <input type="number" name="tuoi" id="tuoi" min="3" max="90" placeholder="25">
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô tuoi -->
+      </p>
+      <p>
+        Bác sĩ:
+        <input type="radio" id="bac-si-an" name="bac_si" value="an" checked> <label for="bac-si-an">BS. An</label>
+        <input type="radio" id="bac-si-ha" name="bac_si" value="ha" checked> <label for="bac-si-an">BS. Hà</label>
+        <input type="radio" id="bac-si-bao" name="bac_si" value="bao" checked> <label for="bac-si-an">BS. Bảo</label>
+        <!-- HOAN_THIEN (Mục 4.3): radio BS. Hà, BS. Bảo -->
+      </p>
+      <p>
+        Thêm:
+        <input type="checkbox" id="them-lan-dau" name="them" value="lan-dau"> <label for="them-lan-dau">Khám lần đầu</label>
+        <input type="checkbox" id="them-bao-hiem" name="them" value="bao-hiem"> <label for="them-bao-hiem">Dùng bảo hiểm</label>
+      </p>
+      <p>
+        <label for="">Triệu chứng</label>
+        <textarea id="trieu-chung" name="trieu_chung" rows="4" maxlength="200"></textarea>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, thêm maxlength="200" cho textarea -->
+      </p>
+      <p>
+        <!-- HOAN_THIEN (Mục 4.3): nút gửi -->
+      </p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+        <div class="footer-col">
+          <h3>Răng Xinh Dental</h3>
+          <p>Răng Xinh Dental – 60 Xã Đàn, Hà Nội</p>
+        </div>
+        <div class="footer-col">
+          <h3>Liên hệ</h3>
+          <p><a href="https://www.facebook.com/rangxinh.demo" target="_blank" rel="noopener">Facebook Răng Xinh Dental</a></p>
+        </div>
+        <div class="footer-col">
+          <h3>Bản tin</h3>
+          <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+          <form class="newsletter">
+            <label for="email-tin">Nhận ưu đãi qua email</label>
+            <input type="email" id="email-tin" placeholder="email@vidu.com">
+            <button type="submit">Đăng ký</button>
+          </form>
+        </div>
+    </div>
+  </footer>
+</body>
+</html>

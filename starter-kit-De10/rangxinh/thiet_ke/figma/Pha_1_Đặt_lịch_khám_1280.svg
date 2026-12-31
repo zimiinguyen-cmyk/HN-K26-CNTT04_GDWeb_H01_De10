@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="903" viewBox="0 0 1280 903">
+<g id="Pha 1 – Đặt lịch khám – 1280">
+<rect id="Nền trang" x="0" y="0" width="1280" height="903" fill="#f0f9ff"/>
+<g id="body">
+<rect id="body – nền" x="0.00" y="0.00" width="1280.00" height="902.77" fill="#f0f9ff"/>
+<g id="header.site-header">
+<defs><filter id="bong6" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="5" flood-color="rgb(0,0,0)" flood-opacity="0.08"/></filter></defs>
+<rect id="header.site-header – nền" x="0.00" y="0.00" width="1280.00" height="70.59" fill="#ffffff" filter="url(#bong6)"/>
+<rect id="header.site-header – viền trên" x="0.00" y="0.00" width="1280.00" height="4.00" fill="#0284c7"/>
+<rect id="header.site-header – viền dưới" x="0.00" y="69.59" width="1280.00" height="1.00" fill="#bae6fd"/>
+<g id="div.container.header-inner">
+<g id="a.logo">
+<text x="70.00" y="44.46" font-family="Arial" font-size="24" font-weight="bold" fill="#0284c7">Răng Xinh Dental</text>
+</g>
+<g id="nav.main-nav">
+<g id="ul">
+<g id="li">
+<g id="a">
+<text x="558.83" y="41.77" font-family="Arial" font-size="16" font-weight="normal" fill="#0c4a6e">Bác sĩ</text>
+</g>
+</g>
+<g id="li 2">
+<g id="a 2">
+<text x="627.30" y="41.77" font-family="Arial" font-size="16" font-weight="normal" fill="#0c4a6e">Bảng giá</text>
+</g>
+</g>
+<g id="li 3">
+<g id="a 3">
+<text x="714.47" y="41.77" font-family="Arial" font-size="16" font-weight="normal" fill="#0c4a6e">Đặt khám</text>
+</g>
+</g>
+</g>
+</g>
+<g id="a.btn.btn-cta">
+<rect id="a.btn.btn-cta – nền" x="1073.08" y="16.00" width="136.92" height="41.59" rx="20.80" fill="#16a34a"/>
+<text x="1093.08" y="41.77" font-family="Arial" font-size="16" font-weight="normal" fill="#ffffff">Đặt lịch khám</text>
+</g>
+</g>
+</g>
+<g id="main.container">
+<g id="h1">
+<text x="70.00" y="135.91" font-family="Arial" font-size="36" font-weight="bold" fill="#0284c7">Đặt lịch khám</text>
+</g>
+<g id="form.booking-form">
+<defs><filter id="bong44" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="rgb(0,0,0)" flood-opacity="0.08"/></filter></defs>
+<rect id="form.booking-form – nền" x="70.00" y="176.41" width="760.00" height="533.11" rx="14.00" fill="#ffffff" filter="url(#bong44)"/>
+<g id="p">
+<g id="label">
+<text x="94.00" y="236.18" font-family="Arial" font-size="16" font-weight="normal" fill="#0c4a6e">Họ tên</text>
+</g>
+<g id="input#ho-ten">
+<rect id="input#ho-ten – nền" x="243.45" y="217.41" width="350.00" height="29.00" fill="#ffffff" stroke="#767676" stroke-width="2"/>
+</g>
+</g>
+<g id="p 2">
+<g id="label 2">
+<text x="94.00" y="283.18" font-family="Arial" font-size="16" font-weight="normal" fill="#0c4a6e">Số điện thoại</text>
+</g>
+<g id="input#dien-thoai">
+<rect id="input#dien-thoai – nền" x="243.45" y="264.41" width="350.00" height="29.00" fill="#ffffff" stroke="#767676" stroke-width="2"/>
+<text x="250.45" y="283.57" font-family="Arial" font-size="13.3333" fill="#757575">0912345678</text>
+</g>
+</g>
+<g id="p 3">
+<g id="label 3">
+<text x="94.00" y="331.33" font-family="Arial" font-size="16" font-weight="normal" fill="#0c4a6e">Ngày khám</text>
+</g>
+<g id="input#ngay-kham">
+<rect id="input#ngay-kham – nền" x="243.45" y="311.41" width="138.33" height="31.33" fill="#ffffff" stroke="#767676" stroke-width="2"/>
+<text x="250.45" y="331.74" font-family="Arial" font-size="13.3333" fill="#757575">mm/dd/yyyy</text>
+</g>
+</g>
+<g id="p 4">
+<g id="label 4">
+<text x="94.00" y="379.50" font-family="Arial" font-size="16" font-weight="normal" fill="#0c4a6e">Dịch vụ</text>
+</g>
+<g id="select#dich-vu">
+<rect id="select#dich-vu – nền" x="242.95" y="360.23" width="113.00" height="30.00" fill="#efefef" stroke="#767676" stroke-width="1"/>
+<text x="250.45" y="379.90" font-family="Arial" font-size="13.3333" fill="#757575">-- Chọn --</text>
+<g id="option">
+</g>
+<g id="option 2">
+</g>
+<g id="option 3">
+</g>
+<g id="option 4">
+</g>
+</g>
+</g>
+<g id="p 5">
+<g id="label 5">
+<text x="94.00" y="426.50" font-family="Arial" font-size="16" font-weight="normal" fill="#0c4a6e">Tuổi</text>
+</g>
+<g id="input#tuoi">
+<rect id="input#tuoi – nền" x="243.45" y="407.73" width="66.00" height="29.00" fill="#ffffff" stroke="#767676" stroke-width="2"/>
+<text x="250.45" y="426.90" font-family="Arial" font-size="13.3333" fill="#757575">25</text>
+</g>
+</g>
+<g id="p 6">
+<text x="94.00" y="471.50" font-family="Arial" font-size="16" font-weight="normal" fill="#0c4a6e">Bác sĩ:</text>
+<g id="input#bac-si-an">
+<circle cx="158.86" cy="465.23" r="6.00" fill="#ffffff" stroke="#767676"/>
+<circle cx="158.86" cy="465.23" r="3.25" fill="#0b57d0"/>
+</g>
+<g id="label 6">
+<text x="172.81" y="471.50" font-family="Arial" font-size="16" font-weight="normal" fill="#0c4a6e">BS. An</text>
+</g>
+<g id="input#bac-si-ha">
+<circle cx="253.69" cy="465.23" r="6.00" fill="#ffffff" stroke="#767676"/>
+</g>
+<g id="label 7">
+<text x="267.64" y="471.50" font-family="Arial" font-size="16" font-weight="normal" fill="#0c4a6e">BS. Hà</text>
+</g>
+<g id="input#bac-si-bao">
+<circle cx="350.28" cy="465.23" r="6.00" fill="#ffffff" stroke="#767676"/>
+</g>
+<g id="label 8">
+<text x="364.23" y="471.50" font-family="Arial" font-size="16" font-weight="normal" fill="#0c4a6e">BS. Bảo</text>
+</g>
+</g>
+<g id="p 7">
+<text x="94.00" y="513.10" font-family="Arial" font-size="16" font-weight="normal" fill="#0c4a6e">Thêm:</text>
+<g id="input#them-lan-dau">
+<rect x="148.30" y="500.83" width="12.00" height="12.00" rx="2" fill="#ffffff" stroke="#767676"/>
+</g>
+<g id="label 9">
+<text x="168.25" y="513.10" font-family="Arial" font-size="16" font-weight="normal" fill="#0c4a6e">Khám lần đầu</text>
+</g>
+<g id="input#them-bao-hiem">
+<rect x="291.94" y="500.83" width="12.00" height="12.00" rx="2" fill="#ffffff" stroke="#767676"/>
+</g>
+<g id="label 10">
+<text x="311.89" y="513.10" font-family="Arial" font-size="16" font-weight="normal" fill="#0c4a6e">Dùng bảo hiểm</text>
+</g>
+</g>
+<g id="p 8">
+<g id="label 11">
+<text x="94.00" y="610.69" font-family="Arial" font-size="16" font-weight="normal" fill="#0c4a6e">Triệu chứng</text>
+</g>
+<g id="textarea#trieu-chung">
+<rect id="textarea#trieu-chung – nền" x="242.95" y="537.42" width="351.00" height="73.00" fill="#ffffff" stroke="#767676" stroke-width="1"/>
+</g>
+</g>
+<g id="p 9">
+<g id="button">
+<rect id="button – nền" x="94.00" y="634.52" width="96.14" height="35.00" rx="17.50" fill="#0284c7"/>
+<text x="118.00" y="656.67" font-family="Arial" font-size="13.3333" font-weight="bold" fill="#ffffff">Đặt lịch</text>
+</g>
+</g>
+</g>
+</g>
+<g id="footer.site-footer">
+<rect id="footer.site-footer – nền" x="0.00" y="741.52" width="1280.00" height="161.25" fill="#0284c7"/>
+<g id="div.container.footer-inner">
+<g id="div.footer-col">
+<g id="h3">
+<text x="70.00" y="786.53" font-family="Arial" font-size="18.72" font-weight="bold" fill="#ffffff">Răng Xinh Dental</text>
+</g>
+<g id="p 10">
+<text x="70.00" y="831.94" font-family="Arial" font-size="16" font-weight="normal" fill="#ffffff">Răng Xinh Dental – 60 Xã Đàn, Hà Nội</text>
+</g>
+</g>
+<g id="div.footer-col 2">
+<g id="h3 2">
+<text x="460.66" y="786.53" font-family="Arial" font-size="18.72" font-weight="bold" fill="#ffffff">Liên hệ</text>
+</g>
+<g id="p 11">
+<g id="a 4">
+<text x="460.66" y="831.94" font-family="Arial" font-size="16" font-weight="normal" fill="#ffffff" text-decoration="underline">Facebook Răng Xinh Dental</text>
+</g>
+</g>
+</g>
+<g id="div.footer-col 3">
+<g id="h3 3">
+<text x="851.33" y="786.53" font-family="Arial" font-size="18.72" font-weight="bold" fill="#ffffff">Bản tin</text>
+</g>
+<g id="form.newsletter">
+<g id="label 12">
+<text x="851.33" y="831.94" font-family="Arial" font-size="16" font-weight="normal" fill="#ffffff">Nhận ưu đãi qua email</text>
+</g>
+<g id="input#email-tin">
+<rect id="input#email-tin – nền" x="852.33" y="844.77" width="195.00" height="29.00" fill="#ffffff" stroke="#767676" stroke-width="2"/>
+<text x="859.33" y="863.93" font-family="Arial" font-size="13.3333" fill="#757575">email@vidu.com</text>
+</g>
+<g id="button 2">
+<rect id="button 2 – nền" x="1053.78" y="849.77" width="62.91" height="19.00" fill="#efefef" stroke="#000000" stroke-width="2"/>
+<text x="1060.78" y="863.92" font-family="Arial" font-size="13.3333" font-weight="normal" fill="#000000">Đăng ký</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g></svg>

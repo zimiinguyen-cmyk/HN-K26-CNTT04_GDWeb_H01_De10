@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tự kiểm tra nhanh – Răng Xinh Dental</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 1.5rem; line-height: 1.5; }
+    .dat { color: #1b5e20; } .chua { color: #b71c1c; }
+    iframe { position: absolute; left: -9999px; top: 0; border: 0; }
+  </style>
+</head>
+<body>
+  <h1>Tự kiểm tra nhanh (không sửa file này)</h1>
+  <p>Mở file này bằng <b>Live Server</b> (chuột phải, chọn Open with Live Server), không mở trực tiếp từ thư mục. Lưu bài rồi tải lại trang này để kiểm tra lại.</p>
+  <p>Chỉ kiểm các trường hợp cơ bản. Đạt hết ở đây <b>chưa chắc</b> được đủ điểm.</p>
+  <ul id="kq"><li>Đang kiểm tra...</li></ul>
+  <iframe id="f-index" src="index.html" width="1280" height="800"></iframe>
+  <iframe id="f-datkham" src="dat-kham.html" width="1280" height="800"></iframe>
+  <iframe id="f-390" src="index.html" width="390" height="800"></iframe>
+  <script>
+    function cho(id) {
+      return new Promise(function (ok) {
+        var f = document.getElementById(id);
+        var xong = function () {
+          try { return f.contentWindow.location.href !== 'about:blank' && f.contentDocument.readyState === 'complete'; }
+          catch (e) { return true; }
+        };
+        if (xong()) ok(f); else f.addEventListener('load', function () { ok(f); });
+      });
+    }
+    Promise.all([cho('f-index'), cho('f-datkham'), cho('f-390')]).then(function (fs) {
+      var ds = [], ul = document.getElementById('kq');
+      function kiem(ten, viec) {
+        try { var loi = viec(); ds.push([ten, loi ? 'Chưa đạt: ' + loi : 'Đạt']); }
+        catch (e) { ds.push([ten, 'Chưa đạt: ' + e.message]); }
+      }
+      var I, D, M;
+      try { I = fs[0].contentDocument; D = fs[1].contentDocument; M = fs[2].contentDocument; I.body; }
+      catch (e) { ul.innerHTML = '<li class="chua">Không đọc được trang. Hãy mở tu_kiem_tra.html bằng Live Server.</li>'; return; }
+      var W = function (doc, sel, prop) { var e = doc.querySelector(sel); return e ? doc.defaultView.getComputedStyle(e).getPropertyValue(prop) : '(không có ' + sel + ')'; };
+      kiem('4.1 index.html có lang="vi" và thẻ meta viewport', function () {
+        if (I.documentElement.getAttribute('lang') !== 'vi') return 'lang đang là "' + I.documentElement.getAttribute('lang') + '"';
+        if (!I.querySelector('meta[name="viewport"]')) return 'chưa có meta viewport';
+      });
+      kiem('4.1 index.html có header, nav, main, footer', function () {
+        var thieu = ['header', 'nav', 'main', 'footer'].filter(function (t) { return !I.querySelector(t); });
+        if (thieu.length) return 'thiếu ' + thieu.join(', ');
+      });
+      kiem('4.2 Bảng trong #bang-gia có 3 ô tiêu đề th', function () {
+        var n = I.querySelectorAll('#bang-gia thead th').length;
+        if (n !== 3) return 'đang có ' + n + ' th trong thead';
+      });
+      kiem('4.3 Form .booking-form gửi bằng POST, ô dien_thoai có pattern', function () {
+        var f = D.querySelector('form.booking-form');
+        if (!f || (f.getAttribute('method') || '').toLowerCase() !== 'post') return 'form chưa có method="post"';
+        var t = f.querySelector('[name="dien_thoai"]');
+        if (!t || !t.getAttribute('pattern')) return 'chưa có ô dien_thoai có pattern';
+      });
+      kiem('4.4 style.css đã được nạp (màu chữ body #0c4a6e)', function () {
+        var c = W(I, 'body', 'color');
+        if (c !== 'rgb(12, 74, 110)') return 'màu chữ body đang là ' + c;
+      });
+      kiem('4.5 box-sizing của .card là border-box', function () {
+        var v = W(I, '.card', 'box-sizing');
+        if (v !== 'border-box') return 'đang là ' + v;
+      });
+      kiem('4.6 .card-list dùng display: flex', function () {
+        var v = W(I, '.card-list', 'display');
+        if (v !== 'flex') return 'đang là ' + v;
+      });
+      kiem('4.7 (Pha 2) Màn 390px không cuộn ngang', function () {
+        var w = M.documentElement.scrollWidth;
+        if (w > 390) return 'trang rộng ' + w + 'px';
+      });
+      ul.innerHTML = ds.map(function (d) {
+        return '<li class="' + (d[1] === 'Đạt' ? 'dat' : 'chua') + '"><b>' + d[1].split(':')[0] + '</b> – ' + d[0] + (d[1] === 'Đạt' ? '' : ' (' + d[1].replace(/^Chưa đạt: /, '') + ')') + '</li>';
+      }).join('');
+    });
+  </script>
+</body>
+</html>
