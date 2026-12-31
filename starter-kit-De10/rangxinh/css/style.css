@@ -278,3 +278,51 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+
+/* Điện thoại: quy tắc gốc */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.hero {
+  flex-direction: column;
+}
+
+.hero-img {
+  width: 100%;
+}
+
+.footer-inner {
+  flex-direction: column;
+}
+
+.footer-col {
+  flex-basis: auto;
+}
+
+/* Từ 768px trở lên */
+@media (min-width: 768px) {
+  .hero {
+    flex-direction: row;
+  }
+
+  .hero-img {
+    width: 45%;
+  }
+
+  .card {
+    flex-basis: 31%;
+  }
+}
+
+/* Từ 1024px trở lên */
+@media (min-width: 1024px) {
+  .footer-inner {
+    flex-direction: row;
+  }
+
+  .footer-col {
+    flex-basis: 220px;
+  }
+}
